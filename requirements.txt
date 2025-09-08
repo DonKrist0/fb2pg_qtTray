@@ -1,0 +1,10 @@
+python-qt5
+PyQt5>=5.15
+psycopg2-binary>=2.9
+SQLAlchemy>=2.0
+pandas>=2.2
+pyyaml>=6.0
+loguru>=0.7
+# Для старых серверов Firebird (вплоть до 1.5/2.0) чаще всего подходит именно fdb
+fdb==2.0.2
+APScheduler>=3.10
